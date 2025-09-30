@@ -1,0 +1,13 @@
+ npx create-expo-app --template blank-typescript
+
+ npm install (reinstala a pasta node modules que deve ser excluida)
+
+ Instalar expo router
+
+ npx expo install expo-router react-native-safe-area-context react-native-screens expo-linking expo-constants expo-status-bar
+
+ npx expo start -c
+
+ Instalar o Drawer
+
+ npx expo install @react-navigation/drawer react-native-gesture-handler react-native-reanimated
